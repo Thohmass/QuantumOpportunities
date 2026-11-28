@@ -12,6 +12,12 @@ location:
   venue: Convention Centre Dublin
 topics: [computing, communication, sensing]
 audience: [researcher, industry]
+cost:
+  kind: paid
+  min: 300
+  max: 675
+  currency: EUR
+  note: Full pass by category and period; regular 300 student, 400 researcher, 600 industry; late up to 675. Day passes 150-175
 url: https://www.eqtc2026.eu/
 description: The European Quantum Technologies Conference, listed as a Quantum Flagship event, held in Dublin. Registration is open on the event site.
 sources:
@@ -22,9 +28,13 @@ sources:
     kind: official
     accessed: 2026-11-21
     note: Organiser site gives 30 Nov – 3 Dec; the Quantum Flagship listing was read earlier with 29 Nov start
+  - url: https://abbey.eventsair.com/eqtc-2026/registration-form
+    kind: official
+    accessed: 2026-11-28
+    note: Registration form with fees in EUR
 checks:
-  last_checked: 2026-11-21
-  unchanged_streak: 1
+  last_checked: 2026-11-28
+  unchanged_streak: 0
 added:
   date: 2026-11-08
   by: scout-2026-11-08
