@@ -2,10 +2,11 @@ id: dtu-qst-hack-2027
 series: dtu-qst-hack
 name: DTU QST-Hack 2027
 type: hackathon
-status: expected
+status: confirmed
 format: in_person
 dates:
-  start: 2027-01
+  start: 2027-01-26
+  end: 2027-01-29
 location:
   city: Lyngby
   country: DK
@@ -13,22 +14,26 @@ location:
 organizers: [dtu]
 topics: [computing, qc-algorithms, qc-software]
 audience: [msc]
-eligibility: "2026: DigiQ students and UCPH–DTU QIS master’s students"
+eligibility: Master's students of DigiQ and the UCPH–DTU QIS programme; by invitation only
 team:
-  note: Small teams; size not stated
-url: https://physics.dtu.dk/research/sections/qpit/events/qst-hack-2026
+  note: Small teams formed on the first day; size not stated
+support:
+  travel_grants: true
+  note: Accepted DigiQ students get free accommodation and can apply for a travel grant of up to 250 EUR
+url: https://physics.dtu.dk/research/sections/qpit/events/qst-hack-2027
 description: "Week-long quantum hackathon at DTU for the DigiQ and UCPH–DTU QIS master’s programmes, with industry cases (2025: Kvantify, KPMG, Qpurpose). Usually the same week as MIT iQuHACK."
-expected:
-  basis: Annual; past editions 28–31 Jan 2025 and 26–30 Jan 2026
-  confidence: high
 sources:
+  - url: https://physics.dtu.dk/research/sections/qpit/events/qst-hack-2027
+    kind: official
+    accessed: 2026-11-28
+    note: 2027 edition page; registration not open yet
   - url: https://physics.dtu.dk/research/sections/qpit/events/qst-hack-2026
     kind: official
     accessed: 2026-10-23
     note: 2026 edition page
 checks:
-  last_checked: 2026-11-09
-  unchanged_streak: 1
+  last_checked: 2026-11-28
+  unchanged_streak: 0
 added:
   date: 2026-10-23
   by: radar-import
