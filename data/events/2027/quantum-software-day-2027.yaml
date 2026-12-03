@@ -1,0 +1,28 @@
+id: quantum-software-day-2027
+name: Quantum Software Day 2027
+series: quantum-software-day
+type: conference
+status: confirmed
+format: in_person
+dates:
+  start: 2027-01-21
+  end: 2027-01-21
+location:
+  city: Helsinki
+  country: FI
+  venue: Exactum building, University of Helsinki (Kumpula)
+organizers: [instituteq]
+topics: [qc-software]
+audience: [msc, phd, postdoc, researcher, industry]
+url: https://instituteq.fi/quantum-software-day-2027/
+description: One-day meeting on quantum software for students, researchers and industry, ending with a poster and pitching session. Free to attend but places are limited; registration goes through the event page.
+sources:
+  - url: https://instituteq.fi/quantum-software-day-2027/
+    kind: official
+    accessed: 2026-12-03
+checks:
+  last_checked: 2026-12-03
+  unchanged_streak: 0
+added:
+  date: 2026-12-03
+  by: scout-2026-12-03

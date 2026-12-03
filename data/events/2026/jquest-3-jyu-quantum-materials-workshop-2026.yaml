@@ -1,0 +1,36 @@
+id: jquest-3-jyu-quantum-materials-workshop-2026
+name: 'JQUEST 3: JYU Novel materials for quantum technology workshop'
+type: workshop
+status: confirmed
+format: in_person
+dates:
+  start: 2026-12-08
+  end: 2026-12-09
+deadlines:
+  - kind: abstract
+    date: 2026-11-25
+    note: the page also mentions 22 November; check with the organisers
+  - kind: registration
+    date: 2026-11-25
+location:
+  city: Jyväskylä
+  country: FI
+  venue: Agora building, Auditorio 2, University of Jyväskylä
+organizers: [university-of-jyvaskyla]
+topics: [materials]
+audience: [phd, postdoc, researcher]
+url: https://www.jyu.fi/en/events/jquest-3-jyu-novel-materials-for-quantum-technology-workshop
+description: Two-day workshop on novel materials for quantum technology with invited speakers from Finland and Europe and a poster session. Free but registration was compulsory and has closed; supported by the Finnish Quantum Flagship.
+sources:
+  - url: https://www.jyu.fi/en/events/jquest-3-jyu-novel-materials-for-quantum-technology-workshop
+    kind: official
+    accessed: 2026-12-03
+  - url: https://nordita.org/nordic-quantum/nordic-quantum-events
+    kind: aggregator
+    accessed: 2026-12-03
+checks:
+  last_checked: 2026-12-03
+  unchanged_streak: 0
+added:
+  date: 2026-12-03
+  by: scout-2026-12-03

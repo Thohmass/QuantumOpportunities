@@ -1,0 +1,27 @@
+id: qubits-2027
+name: Qubits 2027 – D-Wave user conference
+type: conference
+status: confirmed
+format: hybrid
+dates:
+  start: 2027-02-08
+  end: 2027-02-09
+location:
+  city: Boca Raton
+  country: US
+  venue: The Boca Raton
+organizers: [d-wave]
+topics: [qc-algorithms, business]
+audience: [researcher, industry]
+url: https://qubits2027.dwavequantum.com/
+description: D-Wave's annual user conference with customer stories, research talks and technical sessions on annealing and gate-model systems. Attend in person; the first day is livestreamed.
+sources:
+  - url: https://qubits2027.dwavequantum.com/
+    kind: official
+    accessed: 2026-12-03
+checks:
+  last_checked: 2026-12-03
+  unchanged_streak: 0
+added:
+  date: 2026-12-03
+  by: scout-2026-12-03
