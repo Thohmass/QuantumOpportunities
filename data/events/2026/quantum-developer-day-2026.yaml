@@ -1,0 +1,40 @@
+id: quantum-developer-day-2026
+name: Quantum Developer Day 2026
+type: conference
+status: confirmed
+format: hybrid
+dates:
+  start: 2026-12-07
+  end: 2026-12-07
+deadlines:
+  - kind: registration
+    date: 2026-11-20
+    note: or earlier if the room (250 seats) fills
+location:
+  city: Chicago
+  country: US
+  venue: Microsoft Innovation Hub, Aon Center
+organizers: [qbraid]
+topics: [qc-software, qec, qc-algorithms]
+audience: [industry, researcher, anyone]
+cost:
+  kind: mixed
+  min: 0
+  max: 300
+  currency: USD
+  note: in-person ticket 300 USD; livestream free
+url: https://quantumdeveloperday.com/
+description: One-day developer event on building quantum applications and running them on real hardware, with error correction, tooling, quantum-classical workflows, a demo floor and sponsor sessions.
+sources:
+  - url: https://quantumdeveloperday.com/
+    kind: official
+    accessed: 2026-12-03
+  - url: https://www.qureca.com/calendar/quantum-developer-day-2026/
+    kind: aggregator
+    accessed: 2026-12-03
+checks:
+  last_checked: 2026-12-03
+  unchanged_streak: 0
+added:
+  date: 2026-12-03
+  by: scout-2026-12-03

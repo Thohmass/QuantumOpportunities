@@ -1,0 +1,30 @@
+id: qca-connect-2026
+name: Quantum Campus Aarhus Connect 2026
+type: conference
+status: confirmed
+format: in_person
+dates:
+  start: 2026-12-08
+  end: 2026-12-08
+location:
+  city: Århus
+  country: DK
+  venue: Auditorium 1593-012, Aarhus University (Aarhus C)
+organizers: [quantum-campus-aarhus]
+topics: [education]
+audience: [phd, postdoc, researcher, industry]
+url: https://projects.au.dk/quantum/news-and-events/default-title/qca-annual-meeting-2025/qca-connect-2026
+description: Annual one-day gathering of the Aarhus quantum community with invited talks, early-career presentations, a poster session with prize, industry stands and evening networking. Free, but fully booked; a waiting list is open.
+sources:
+  - url: https://projects.au.dk/quantum/news-and-events/default-title/qca-annual-meeting-2025/qca-connect-2026
+    kind: official
+    accessed: 2026-12-03
+  - url: https://nordita.org/nordic-quantum/nordic-quantum-events
+    kind: aggregator
+    accessed: 2026-12-03
+checks:
+  last_checked: 2026-12-03
+  unchanged_streak: 0
+added:
+  date: 2026-12-03
+  by: scout-2026-12-03

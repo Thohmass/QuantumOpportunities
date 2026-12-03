@@ -1,0 +1,33 @@
+id: qpc27-quantum-phenomenology-colliders-2027
+name: Quantum Phenomenology at Colliders Workshop (QPC27)
+type: workshop
+status: confirmed
+format: in_person
+dates:
+  start: 2027-01-20
+  end: 2027-01-22
+deadlines:
+  - kind: abstract
+    date: 2027-01-04
+  - kind: registration
+    date: 2027-01-04
+    note: non-US citizens without a Brookhaven appointment must register by 2026-12-21
+location:
+  city: Upton
+  country: US
+  venue: Brookhaven National Laboratory
+organizers: [brookhaven-national-laboratory]
+topics: [qit]
+audience: [phd, postdoc, researcher]
+url: https://www.bnl.gov/qpc27/
+description: Workshop on quantum-information ideas applied to collider physics. Not open to the public; advance online registration is required and abstracts are submitted with it.
+sources:
+  - url: https://www.bnl.gov/qpc27/
+    kind: official
+    accessed: 2026-12-03
+checks:
+  last_checked: 2026-12-03
+  unchanged_streak: 0
+added:
+  date: 2026-12-03
+  by: scout-2026-12-03

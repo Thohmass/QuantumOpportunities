@@ -1,0 +1,36 @@
+id: steelqec-workshop-2027
+name: SteelQEC Workshop 2027
+type: workshop
+status: confirmed
+format: in_person
+dates:
+  start: 2027-03-08
+  end: 2027-03-10
+deadlines:
+  - kind: abstract
+    date: 2027-01-22
+    note: talk abstracts; poster abstracts by 2027-02-15
+  - kind: registration
+    date: 2027-02-15
+location:
+  city: Sheffield
+  country: GB
+  venue: The Edge, Endcliffe, University of Sheffield
+organizers: [university-of-sheffield]
+topics: [qec]
+audience: [phd, postdoc, researcher]
+url: https://qec.codes/steel2027/
+description: Workshop on practical quantum error correction tied to hardware constraints, plus benchmarking, resource estimation and error mitigation. Contributed talks, posters and technical discussion. Fee not yet announced.
+sources:
+  - url: https://qec.codes/steel2027/
+    kind: official
+    accessed: 2026-12-03
+  - url: https://www.qureca.com/calendar/steelqec-workshop-2027/
+    kind: aggregator
+    accessed: 2026-12-03
+checks:
+  last_checked: 2026-12-03
+  unchanged_streak: 0
+added:
+  date: 2026-12-03
+  by: scout-2026-12-03

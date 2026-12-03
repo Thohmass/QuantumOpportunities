@@ -1,0 +1,35 @@
+id: sm2q-glasgow-quantum-summit-2026
+name: SM²Q 2026 & 1st Glasgow Quantum Summit
+type: conference
+status: confirmed
+format: in_person
+dates:
+  start: 2026-12-02
+  end: 2026-12-04
+deadlines:
+  - kind: registration
+    date: 2026-11-16
+  - kind: abstract
+    date: 2026-10-12
+location:
+  city: Glasgow
+  country: GB
+  venue: Glasgow University Union
+organizers: [university-of-glasgow]
+topics: [hw-superconducting, materials, business]
+audience: [phd, postdoc, researcher, industry]
+url: https://www.gla.ac.uk/events/conferences/sm2q2026/
+description: First edition of a conference series on superconducting materials and quantum hardware, held with the first Glasgow Quantum Summit for the wider community. Technical sessions, keynotes, panels and networking. A student winter school runs 30 Nov–1 Dec just before.
+sources:
+  - url: https://www.gla.ac.uk/events/conferences/sm2q2026/
+    kind: official
+    accessed: 2026-12-03
+  - url: https://www.qureca.com/calendar/sm%c2%b2q-2026-1st-glasgow-quantum-summit/
+    kind: aggregator
+    accessed: 2026-12-03
+checks:
+  last_checked: 2026-12-03
+  unchanged_streak: 0
+added:
+  date: 2026-12-03
+  by: scout-2026-12-03
