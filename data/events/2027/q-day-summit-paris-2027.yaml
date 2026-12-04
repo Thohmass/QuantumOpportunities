@@ -1,0 +1,29 @@
+id: q-day-summit-paris-2027
+name: Q-Day Summit 2027 (Paris)
+type: conference
+status: confirmed
+format: in_person
+dates:
+  start: 2027-06-08
+  end: 2027-06-08
+location:
+  city: Paris
+  country: FR
+topics: [pqc, business]
+audience: [industry]
+eligibility: Executive audience of about 300 (C-level, CISOs); participation is free but by selection after application
+url: https://www.qdaysummit.com
+description: Executive summit on the transition to post-quantum cryptography and harvest-now-decrypt-later risk, with keynotes and round tables. Venue still to be announced. The aggregator lists 8-10 June; the official page gives 8 June.
+sources:
+  - url: https://www.qdaysummit.com
+    kind: official
+    accessed: 2026-12-04
+  - url: https://quantum.info/conf/2027.html
+    kind: aggregator
+    accessed: 2026-12-04
+checks:
+  last_checked: 2026-12-04
+  unchanged_streak: 0
+added:
+  date: 2026-12-04
+  by: scout-2026-12-04

@@ -1,0 +1,32 @@
+id: etsi-iqc-quantum-safe-cryptography-2027
+name: ETSI/IQC Quantum Safe Cryptography Conference 2027
+type: conference
+status: confirmed
+format: in_person
+dates:
+  start: 2027-06-29
+  end: 2027-07-01
+deadlines:
+  - kind: abstract
+    date: 2027-01-25
+    note: presentation and poster submissions
+location:
+  city: Tokyo
+  country: JP
+  venue: Ito International Research Center, University of Tokyo
+organizers: [iqc-waterloo]
+topics: [pqc, qkd]
+audience: [researcher, industry]
+url: https://uwaterloo.ca/institute-for-quantum-computing/events/etsiiqc-quantum-safe-cryptography-conference-2027
+description: Conference by ETSI and IQC on the transition to quantum-safe cryptography, for standardisation, government and industry communities, with separate executive and technical tracks. Hosted by NICT and co-hosted by Toshiba.
+sources:
+  - url: https://uwaterloo.ca/institute-for-quantum-computing/events/etsiiqc-quantum-safe-cryptography-conference-2027
+    kind: official
+    accessed: 2026-12-04
+    note: registration expected to open by end of March 2027
+checks:
+  last_checked: 2026-12-04
+  unchanged_streak: 0
+added:
+  date: 2026-12-04
+  by: scout-2026-12-04

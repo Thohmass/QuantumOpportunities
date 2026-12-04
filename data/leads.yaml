@@ -1,32 +1,26 @@
 # Unverified hints (no official page confirmed yet). Not shown on the site.
 # The Scout tries to confirm each on its official page; confirmed leads become events and are removed.
-- title: Quantum hackathons and schools in Africa and Latin America (QWorld, Quantum Africa, Africa Quantum Institute, Quantum Hackathon LATAM)
-  found: 2026-11-08
-  hint: 2026-11-20 - Africa Quantum Institute says more events on the African continent follow in 2027 (no dates); Quantum Hackathon LATAM ran 1–3 Oct 2025, no 2027 edition seen; 2026-11-25 qworld.net lists only 2026 QBronze/QSilver events (month only) plus a QWorld Annual Meeting 2026 and QIntern 2026 without dates, no 2027 events yet; 2026-11-30 qworld.net still lists no 2027 events; 2026-12-03 still none
-  url: https://qworld.net/
-  tries: 3
-  last_tried: 2026-12-03
-- title: Quantum-2027 (PAGES Conferences), Berlin, 24–25 May 2027
-  found: 2026-11-18
-  hint: Only seen in a visitberlin.de listing (2026-11-25, 2026-11-30, "International Conference on Quantum Computing, Cyber Security and Artificial Intelligence"); no official PAGES Conferences page found, no venue; commercial-style organiser, so check reputation before creating
-  url: https://www.visitberlin.de/en/event/international-conference-quantum-computing-cyber-security-and-artificial-intelligence
-  tries: 3
-  last_tried: 2026-11-30
-- title: Black Hat Asia 2027 Quantum Security Summit, Singapore (2 Mar 2027, Marina Bay Sands)
-  found: 2026-11-20
-  hint: Seen only in a search summary of blackhat.com/asia/quantum-security-summit.html; WebFetch 403 (again 2026-11-25, 2026-11-30) and browser Cloudflare block earlier; one-day summit track of a commercial security conference
-  url: https://blackhat.com/asia/quantum-security-summit.html
-  tries: 3
-  last_tried: 2026-11-30
-- title: World Conference on Quantum Computing and Applications (WCQCA-2027), Osaka, 22–24 Mar 2027
-  found: 2026-11-27
-  hint: Only on aggregators (conferenceindex.org, skiddle, eventbrite, ctomagazine); organiser The Iconic Meetings (commercial, many generic conferences), venue Grand Prince Hotel Osaka Bay, official site not opened (quantum.theiconicmeetings.com per an aggregator, unconfirmed); sources disagree on end date; check reputation before creating; 2026-12-03 official page http://www.quantum.theiconicmeetings.com/ opened - confirms 22–24 Mar 2027, Grand Prince Hotel Osaka Bay, hybrid, organiser The Iconic Meetings (Houston address); left as lead because organiser is commercial/generic and the page has an inconsistent contact link
-  url: http://www.quantum.theiconicmeetings.com/
-  tries: 3
-  last_tried: 2026-12-03
 - title: Quantum.Tech World 2027, Boston (25–26 May 2027, Encore Boston Harbor, co-located with Compute.Tech)
   found: 2026-11-25
-  hint: Dates seen only on aggregator showsbee.com; official Alpha Events page alphaevents.com/events-quantumtechus returns 403 to WebFetch and the browser (again 2026-11-30); 2026 edition was 25–26 Jun 2026
+  hint: Dates seen only on aggregator showsbee.com; official Alpha Events page alphaevents.com/events-quantumtechus returns 403 to WebFetch and the browser (again 2026-11-30, 2026-12-04); 2026 edition was 25–26 Jun 2026
   url: https://www.alphaevents.com/events-quantumtechus
-  tries: 2
-  last_tried: 2026-11-30
+  tries: 3
+  last_tried: 2026-12-04
+- title: ITAMP Winter School on AMO Science – Strong Quantum Light-Matter Interactions (14–20 Feb 2027, Oracle, Arizona)
+  found: 2026-12-04
+  hint: Seen on quantum.info/conf/2027.html; the linked ITAMP page lweb.cfa.harvard.edu/itamp-event/winter-school-strong-quantum-light-matter-interactions returned 404
+  url: https://lweb.cfa.harvard.edu/itamp-event/winter-school-strong-quantum-light-matter-interactions
+  tries: 1
+  last_tried: 2026-12-04
+- title: Q-Day Series Finance & Space (4 Feb 2027, Luxembourg)
+  found: 2026-12-04
+  hint: Listed on qdaysummit.com and quantum.info with a date only; no venue, format or agenda on any page
+  url: https://www.qdaysummit.com/en/series/luxembourg
+  tries: 1
+  last_tried: 2026-12-04
+- title: IQT Post-Quantum Strategies / IQT PQC 2027, New York
+  found: 2026-12-04
+  hint: quantum.info says 25–26 Oct 2027; iqtevent.com says Post-Quantum Strategies 15–16 Jun 2027 with website forthcoming. Contradictory, no official event page
+  url: https://iqtevent.com
+  tries: 1
+  last_tried: 2026-12-04

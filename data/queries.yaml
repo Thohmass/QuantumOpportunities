@@ -13,13 +13,13 @@
   uses: 4
   yield: 0
 - q: quantum challenge competition prize {year}
-  last_used: 2026-11-27
-  uses: 5
+  last_used: 2026-12-04
+  uses: 6
   yield: 0
 - q: quantum summer school {year} application
-  last_used: 2026-11-25
-  uses: 3
-  yield: 3
+  last_used: 2026-12-04
+  uses: 4
+  yield: 4
 - q: quantum winter school {year}
   last_used: 2026-11-27
   uses: 3
@@ -37,12 +37,12 @@
   uses: 4
   yield: 1
 - q: quantum sensing metrology conference {year}
-  last_used: 2026-11-25
-  uses: 3
+  last_used: 2026-12-04
+  uses: 4
   yield: 3
 - q: quantum communication networks conference {year}
-  last_used: 2026-11-27
-  uses: 5
+  last_used: 2026-12-04
+  uses: 6
   yield: 0
 - q: quantum machine learning workshop school {year}
   last_used: 2026-12-03
@@ -57,8 +57,8 @@
   uses: 4
   yield: 1
 - q: quantum computing conference Asia {year}
-  last_used: 2026-11-27
-  uses: 5
+  last_used: 2026-12-04
+  uses: 6
   yield: 2
 - q: quantum computing conference North America {year}
   last_used: 2026-11-30
@@ -77,6 +77,6 @@
   uses: 4
   yield: 2
 - q: post-quantum cryptography conference {year}
-  last_used: 2026-11-27
-  uses: 5
+  last_used: 2026-12-04
+  uses: 6
   yield: 1

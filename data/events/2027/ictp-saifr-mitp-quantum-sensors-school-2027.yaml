@@ -1,0 +1,30 @@
+id: ictp-saifr-mitp-quantum-sensors-school-2027
+name: Joint ICTP-SAIFR/MITP School on Quantum Sensors for Fundamental Physics 2027
+type: summer_school
+status: confirmed
+format: in_person
+dates:
+  start: 2027-09-13
+  end: 2027-09-19
+location:
+  city: São Paulo
+  country: BR
+  venue: IFT-UNESP auditorium / ICTP-SAIFR
+organizers: [ictp-saifr]
+topics: [sensing, qit]
+url: https://www.ictp-saifr.org/saifr-mitp-qsfp2027/
+description: School on quantum sensing technologies for tests of fundamental physics, organised jointly by ICTP-SAIFR in São Paulo and MITP. Application deadline not yet shown on the page.
+sources:
+  - url: https://www.ictp-saifr.org/saifr-mitp-qsfp2027/
+    kind: official
+    accessed: 2026-12-04
+    note: the aggregator lists 13-17 Sep, the official page 13-19 Sep; the official page is used
+  - url: https://quantum.info/conf/2027.html
+    kind: aggregator
+    accessed: 2026-12-04
+checks:
+  last_checked: 2026-12-04
+  unchanged_streak: 0
+added:
+  date: 2026-12-04
+  by: scout-2026-12-04

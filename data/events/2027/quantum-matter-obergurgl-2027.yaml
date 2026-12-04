@@ -1,0 +1,33 @@
+id: quantum-matter-obergurgl-2027
+name: Quantum Matter 2027 (Obergurgl)
+type: conference
+status: confirmed
+format: in_person
+dates:
+  start: 2027-02-07
+  end: 2027-02-13
+deadlines:
+  - kind: abstract
+    date: 2026-12-15
+    note: application deadline (extended); places are limited; 20 applicants chosen for short hot-topic talks
+location:
+  city: Innsbruck
+  country: AT
+  venue: Obergurgl (Tyrol)
+topics: [materials, simulation, optics]
+audience: [phd, postdoc, researcher]
+url: https://ucan.physics.utoronto.ca/conferences/obergurgl2027/
+description: Week-long conference in the Tyrolean Alps on correlated electron systems and their cold-atom quantum simulators, with a focus on entanglement. Invited talks plus selected short hot-topic talks.
+sources:
+  - url: https://ucan.physics.utoronto.ca/conferences/obergurgl2027/
+    kind: official
+    accessed: 2026-12-04
+  - url: https://quantum.info/conf/2027.html
+    kind: aggregator
+    accessed: 2026-12-04
+checks:
+  last_checked: 2026-12-04
+  unchanged_streak: 0
+added:
+  date: 2026-12-04
+  by: scout-2026-12-04

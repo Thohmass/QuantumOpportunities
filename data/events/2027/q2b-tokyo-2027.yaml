@@ -1,0 +1,30 @@
+id: q2b-tokyo-2027
+name: Q2B Tokyo 2027 – Quantum Value in Sight
+type: conference
+status: confirmed
+format: in_person
+dates:
+  start: 2027-06-01
+  end: 2027-06-02
+location:
+  city: Tokyo
+  country: JP
+  venue: Grand Hyatt Tokyo
+organizers: [qc-ware]
+topics: [computing, business]
+audience: [industry, researcher]
+url: https://q2b.qcware.com/conference/2027-tokyo
+description: Two-day in-person Q2B enterprise quantum conference in Tokyo, run in Japanese and English with interpretation. Registration is announced to open in February 2027; case-study submissions are invited.
+sources:
+  - url: https://q2b.qcware.com/conference/2027-tokyo
+    kind: official
+    accessed: 2026-12-04
+  - url: https://quantum.info/conf/2027.html
+    kind: aggregator
+    accessed: 2026-12-04
+checks:
+  last_checked: 2026-12-04
+  unchanged_streak: 0
+added:
+  date: 2026-12-04
+  by: scout-2026-12-04

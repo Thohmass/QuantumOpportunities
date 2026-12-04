@@ -1,0 +1,29 @@
+id: european-conference-trapped-ions-2027
+name: 9th European Conference on Trapped Ions (ECTI 2027)
+type: conference
+status: confirmed
+format: in_person
+dates:
+  start: 2027-07-05
+  end: 2027-07-09
+location:
+  city: Stockholm
+  country: SE
+  venue: Albano campus, Stockholm University
+topics: [hw-trapped-ions, optics]
+audience: [phd, postdoc, researcher]
+url: https://indico.fysik.su.se/event/9749/
+description: Five-day in-person conference on trapped-ion physics and technology, chaired by Ana Predojević, Markus Hennrich and Michael Drewsen. Deadlines are on a separate page not read.
+sources:
+  - url: https://indico.fysik.su.se/event/9749/
+    kind: official
+    accessed: 2026-12-04
+  - url: https://quantum.info/conf/2027.html
+    kind: aggregator
+    accessed: 2026-12-04
+checks:
+  last_checked: 2026-12-04
+  unchanged_streak: 0
+added:
+  date: 2026-12-04
+  by: scout-2026-12-04

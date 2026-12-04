@@ -2,17 +2,23 @@ id: chalmers-wacqt-ibm-hackathon-2027
 series: chalmers-wacqt-ibm-hackathon
 name: Chalmers/WACQT × IBM Quantum Hackathon 2027
 type: hackathon
-status: expected
+status: confirmed
 format: in_person
 dates:
-  start: 2027-01
+  start: 2027-01-22
+  end: 2027-01-24
+deadlines:
+  - kind: registration
+    date: 2027-01-08
+    note: or earlier if all places fill; confirmations by 11 January
 location:
   city: Gothenburg
   country: SE
+  venue: Chalmers campus Johanneberg
 organizers: [wacqt, chalmers, ibm-quantum]
 topics: [computing, qc-algorithms, qc-software]
 audience: [bsc, msc, phd]
-eligibility: Students with Python and quantum-gate basics; a preparation lecture is mandatory
+eligibility: Open to people aged 18+ who study at a Swedish university or work in Swedish industry; a mandatory 1.5-hour Qiskit preparation lecture takes place on 2027-01-18
 team:
   note: 2026 had close to 40 participants
 hardware:
@@ -23,16 +29,16 @@ support:
   note: No travel, accommodation or visa funding
 url: https://www.chalmers.se/en/centres/wacqt/wacqt-quantum-technology-testbed/quantum-hackathon/
 description: Weekend hackathon at Chalmers in Gothenburg with WACQT and IBM Quantum, running circuits on IBM hardware. Small and student-focused.
-expected:
-  basis: Annual; last edition 24–25 Jan 2026
-  confidence: medium
 sources:
+  - url: https://www.chalmers.se/en/research/centres/wacqt/wacqt-quantum-technology-testbed/quantum-hackathon-2027/
+    kind: official
+    accessed: 2026-12-04
   - url: https://www.chalmers.se/en/centres/wacqt/wacqt-quantum-technology-testbed/quantum-hackathon/
     kind: official
     accessed: 2026-10-23
 checks:
-  last_checked: 2026-11-28
-  unchanged_streak: 2
+  last_checked: 2026-12-04
+  unchanged_streak: 0
 added:
   date: 2026-10-23
   by: radar-import
