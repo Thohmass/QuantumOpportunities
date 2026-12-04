@@ -1,0 +1,29 @@
+id: qcsc-workshop-2026
+name: QCSC Workshop 2026 – Quantum Computing and Simulation Center
+type: workshop
+status: confirmed
+format: in_person
+dates:
+  start: 2026-12-16
+  end: 2026-12-18
+location:
+  city: Trieste
+  country: IT
+  venue: Euler-Lagrange Lecture Hall, ICTP
+topics: [simulation, qc-algorithms, qc-benchmarking]
+audience: [phd, postdoc, researcher, industry]
+url: https://indico.ictp.it/event/11581/
+description: Three-day meeting of the Quantum Computing and Simulation Center consortium on open quantum systems, many-body dynamics, optimisation, algorithms and benchmarking. Includes contributed talks, posters, an introductory hands-on session and the annual assembly.
+sources:
+  - url: https://indico.ictp.it/event/11581/
+    kind: official
+    accessed: 2026-12-04
+  - url: https://www.qureca.com/calendar/qcsc-workshop-2026-quantum-computing-and-simulation-center/
+    kind: aggregator
+    accessed: 2026-12-04
+checks:
+  last_checked: 2026-12-04
+  unchanged_streak: 0
+added:
+  date: 2026-12-04
+  by: scout-2026-12-04

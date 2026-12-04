@@ -1,0 +1,33 @@
+id: quantum-summit-new-mexico-2027
+name: Quantum Summit 2027 (New Mexico, Santa Fe)
+type: conference
+status: confirmed
+format: in_person
+dates:
+  start: 2027-02-02
+  end: 2027-02-03
+deadlines:
+  - kind: registration
+    date: 2027-01-18
+location:
+  city: Santa Fe
+  country: US
+  venue: Santa Fe Convention Center
+topics: [business, education]
+audience: [industry, researcher, phd, postdoc]
+url: https://web.cvent.com/event/fa33071f-a748-44d0-8fc6-67c178406d63/summary
+description: 'Two-day summit on New Mexico''s quantum ecosystem: state capabilities, company formation, workforce programmes, state and national strategy, and access to capital. Includes a student and postdoc poster reception. Steering committee chaired by a Los Alamos National Laboratory scientist.'
+sources:
+  - url: https://web.cvent.com/event/fa33071f-a748-44d0-8fc6-67c178406d63/summary
+    kind: official
+    accessed: 2026-12-04
+    note: no organiser named on the page; find-similar flagged only name overlap with other summits, not the same event
+  - url: https://quantum.info/conf/2027.html
+    kind: aggregator
+    accessed: 2026-12-04
+checks:
+  last_checked: 2026-12-04
+  unchanged_streak: 0
+added:
+  date: 2026-12-04
+  by: scout-2026-12-04

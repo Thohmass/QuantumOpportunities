@@ -1,0 +1,32 @@
+id: qsys-2027
+name: QSYS 2027 – Quantum School for Young Students (IQC Waterloo)
+type: summer_school
+status: confirmed
+format: hybrid
+dates:
+  start: 2027-08-03
+  end: 2027-08-12
+deadlines:
+  - kind: application
+    date: 2027-05-02
+location:
+  city: Waterloo
+  country: CA
+  venue: Online; optional in-person lab day on 16 Aug 2027 at the University of Waterloo
+organizers: [iqc-waterloo]
+topics: [education, computing, qkd, optics]
+audience: [highschool]
+eligibility: High-school students in Canada (Grade 11–12 recommended) and Canadian citizens or permanent residents abroad; Girls in Quantum members elsewhere may qualify for the online sessions
+team: n/a
+url: https://uwaterloo.ca/institute-for-quantum-computing/programs/qsys
+description: Online enrichment school for high-school students run by Waterloo’s Institute for Quantum Computing, with lectures, group problem solving and mentoring on quantum mechanics, entanglement, computing and cryptography.
+sources:
+  - url: https://uwaterloo.ca/institute-for-quantum-computing/programs/qsys
+    kind: official
+    accessed: 2026-12-04
+checks:
+  last_checked: 2026-12-04
+  unchanged_streak: 0
+added:
+  date: 2026-12-04
+  by: scout-2026-12-04

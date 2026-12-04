@@ -1,0 +1,36 @@
+id: qpl-2027
+name: QPL 2027 – 24th International Conference on Quantum Physics and Logic
+type: conference
+status: confirmed
+format: in_person
+dates:
+  start: 2027-07-05
+  end: 2027-07-09
+deadlines:
+  - kind: abstract
+    date: 2027-02-12
+    note: AoE
+  - kind: abstract
+    date: 2027-02-19
+    note: paper submission, AoE
+location:
+  city: Odense
+  country: DK
+organizers: [university-of-southern-denmark]
+topics: [qit, computing, qc-software]
+audience: [phd, postdoc, researcher]
+url: https://qplconference.org
+description: Annual conference on formal, categorical and logical methods for quantum theory, computation and communication. Hosted in 2027 by the Centre for Quantum Mathematics at the University of Southern Denmark.
+sources:
+  - url: https://qplconference.org
+    kind: official
+    accessed: 2026-12-04
+  - url: https://quantum.info/conf/2027.html
+    kind: aggregator
+    accessed: 2026-12-04
+checks:
+  last_checked: 2026-12-04
+  unchanged_streak: 0
+added:
+  date: 2026-12-04
+  by: scout-2026-12-04

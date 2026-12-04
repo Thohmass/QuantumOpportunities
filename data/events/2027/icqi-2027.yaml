@@ -1,0 +1,28 @@
+id: icqi-2027
+name: ICQI 2027 – International Conference on Quantum Intelligence
+type: conference
+status: confirmed
+format: in_person
+dates:
+  start: 2027-07-06
+  end: 2027-07-09
+location:
+  city: Beijing
+  country: CN
+topics: [qml, computing]
+audience: [researcher]
+url: https://indico.iphy.ac.cn/event/10/
+description: Four-day conference in Beijing on quantum intelligence. The call for abstracts is announced as opening soon; no venue named yet.
+sources:
+  - url: https://indico.iphy.ac.cn/event/10/
+    kind: official
+    accessed: 2026-12-04
+  - url: https://quantum.info/conf/2027.html
+    kind: aggregator
+    accessed: 2026-12-04
+checks:
+  last_checked: 2026-12-04
+  unchanged_streak: 0
+added:
+  date: 2026-12-04
+  by: scout-2026-12-04

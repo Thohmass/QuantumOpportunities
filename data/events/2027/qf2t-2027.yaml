@@ -1,0 +1,34 @@
+id: qf2t-2027
+name: National Conference 2027 – From Quantum Foundations to Quantum Technologies (QF2T)
+type: conference
+status: confirmed
+format: in_person
+dates:
+  start: 2027-02-06
+  end: 2027-02-08
+deadlines:
+  - kind: registration
+    date: 2026-11-30
+    note: application and abstract deadline for industry/R&D group (extended); research scholars and faculty groups already closed
+location:
+  city: Jodhpur
+  country: IN
+  venue: IIT Jodhpur
+topics: [qit, communication, computing, sensing, optics]
+audience: [phd, postdoc, researcher, industry]
+url: https://events.iitj.ac.in/QF2T2027/
+description: Three-day national meeting at IIT Jodhpur with invited talks, contributed talks, posters and industry sessions across quantum foundations, information, computation, thermodynamics and sensing. Includes a session honouring Prof. Guruprasad Kar.
+sources:
+  - url: https://events.iitj.ac.in/QF2T2027/
+    kind: official
+    accessed: 2026-12-04
+    note: WebFetch failed on a certificate error; read in the browser
+  - url: https://www.qureca.com/calendar/national-conference-2027-from-quantum-foundations-to-quantum-technologies-qf2t/
+    kind: aggregator
+    accessed: 2026-12-04
+checks:
+  last_checked: 2026-12-04
+  unchanged_streak: 0
+added:
+  date: 2026-12-04
+  by: scout-2026-12-04

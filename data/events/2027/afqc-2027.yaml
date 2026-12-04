@@ -1,0 +1,36 @@
+id: afqc-2027
+name: AFQC 2027
+type: conference
+status: confirmed
+format: in_person
+dates:
+  start: 2027-05-24
+  end: 2027-05-25
+location:
+  city: Hannover
+  country: DE
+organizers: [dlr-qci]
+topics: [computing]
+audience: [researcher, industry]
+url: https://qci.dlr.de/afqc2027
+cost:
+  kind: paid
+  min: 99
+  max: 99
+  currency: EUR
+  note: Covers both days, catering, industry showcase and party; hosts of workshops and salon talks attend free
+description: Two-day festival-style conference for the German and European quantum computing ecosystem, organised by the DLR Quantum Computing Initiative, with workshops, salon talks, pitches and an industry showcase. Venue and programme not yet announced.
+sources:
+  - url: https://qci.dlr.de/afqc2027
+    kind: official
+    accessed: 2026-12-04
+    note: page gives conflicting start dates for ticket sale (end of January) and registration (end of February)
+  - url: https://qt.eu/events/afqc-2027
+    kind: aggregator
+    accessed: 2026-12-04
+checks:
+  last_checked: 2026-12-04
+  unchanged_streak: 0
+added:
+  date: 2026-12-04
+  by: scout-2026-12-04
