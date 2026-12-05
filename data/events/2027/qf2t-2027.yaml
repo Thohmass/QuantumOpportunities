@@ -27,8 +27,8 @@ sources:
     kind: aggregator
     accessed: 2026-12-04
 checks:
-  last_checked: 2026-12-04
-  unchanged_streak: 0
+  last_checked: 2026-12-05
+  unchanged_streak: 1
 added:
   date: 2026-12-04
   by: scout-2026-12-04

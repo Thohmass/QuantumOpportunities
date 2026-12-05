@@ -1,0 +1,27 @@
+id: national-quantum-fest-2027
+series: national-quantum-fest
+name: National Quantum Fest 2027 – Quantum Hackathon
+type: hackathon
+status: expected
+format: in_person
+dates:
+  start: 2027-12
+location:
+  city: Tumakuru
+  country: IN
+organizers: [sit-tumakuru]
+topics: [computing, qc-algorithms, qc-software]
+url: https://nationalquantumfest.com/
+expected:
+  basis: Annual series; previous edition December 2026
+  confidence: medium
+sources:
+  - url: https://nationalquantumfest.com/
+    kind: official
+    accessed: 2026-11-21
+checks:
+  last_checked: 2026-12-05
+  unchanged_streak: 0
+added:
+  date: 2026-12-05
+  by: expected-stub

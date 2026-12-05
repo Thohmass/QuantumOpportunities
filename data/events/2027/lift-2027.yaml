@@ -27,8 +27,8 @@ sources:
     kind: official
     accessed: 2026-11-21
 checks:
-  last_checked: 2026-11-28
-  unchanged_streak: 3
+  last_checked: 2026-12-05
+  unchanged_streak: 4
 added:
   date: 2026-11-08
   by: scout-2026-11-08
