@@ -20,8 +20,8 @@ sources:
     accessed: 2026-11-11
     note: 2026 edition dates and annual format; no 2027 dates listed
 checks:
-  last_checked: 2026-11-11
-  unchanged_streak: 0
+  last_checked: 2026-12-05
+  unchanged_streak: 1
 added:
   date: 2026-11-11
   by: scout-2026-11-11

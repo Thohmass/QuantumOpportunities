@@ -21,15 +21,18 @@ deadlines:
     note: Short-talk applications (extended from 16 November)
   - kind: registration
     date: 2027-01-12
-    note: General registration and poster applications; registration is free
+    note: Poster presentation applications and social gathering registration; may close early; registration is free
+  - kind: registration
+    date: 2027-01-31
+    note: Attendance-only registration; may close early
 description: Week-long workshop at YITP Kyoto on stochastic thermodynamics and quantum information, with short talks and a poster session. Free registration, no travel support for general participants.
 sources:
   - url: https://indico.yukawa.kyoto-u.ac.jp/event/91/
     kind: official
-    accessed: 2026-11-21
+    accessed: 2026-12-05
     note: Participant information page; scientific scope inferred from the workshop title
 checks:
-  last_checked: 2026-11-21
+  last_checked: 2026-12-05
   unchanged_streak: 0
 added:
   date: 2026-11-18
