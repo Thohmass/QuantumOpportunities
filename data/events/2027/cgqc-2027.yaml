@@ -1,0 +1,32 @@
+id: cgqc-2027
+name: Canadian Graduate Quantum Conference (CGQC) 2027
+type: conference
+status: confirmed
+format: in_person
+dates:
+  start: 2027-05-25
+  end: 2027-05-28
+deadlines:
+  - kind: abstract
+    date: 2027-02-12
+    note: applications to present a talk or poster
+location:
+  city: Waterloo
+  country: CA
+  venue: Quantum-Nano Centre (University of Waterloo), then Perimeter Institute
+organizers: [iqc-waterloo]
+topics: [computing]
+audience: [msc, phd]
+eligibility: Graduate students in quantum information across Canada
+url: https://uwaterloo.ca/institute-for-quantum-computing/events/canadian-graduate-quantum-conference-cgqc
+description: Four-day conference for graduate students in quantum information from Canadian institutes, with talks, posters, invited speakers and networking with Canadian quantum industry. Held at IQC and Perimeter Institute.
+sources:
+  - url: https://uwaterloo.ca/institute-for-quantum-computing/events/canadian-graduate-quantum-conference-cgqc
+    kind: official
+    accessed: 2026-12-07
+checks:
+  last_checked: 2026-12-07
+  unchanged_streak: 0
+added:
+  date: 2026-12-07
+  by: scout-2026-12-07

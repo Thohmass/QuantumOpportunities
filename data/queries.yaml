@@ -5,8 +5,8 @@
   uses: 4
   yield: 1
 - q: quantum computing hackathon Europe {year}
-  last_used: 2026-11-30
-  uses: 5
+  last_used: 2026-12-07
+  uses: 6
   yield: 0
 - q: quantum hackathon Nordic Denmark Sweden Finland Norway {year}
   last_used: 2026-12-03
@@ -21,12 +21,12 @@
   uses: 4
   yield: 4
 - q: quantum winter school {year}
-  last_used: 2026-11-27
-  uses: 3
+  last_used: 2026-12-07
+  uses: 4
   yield: 1
 - q: quantum computing summer school PhD master's {year}
-  last_used: 2026-11-30
-  uses: 4
+  last_used: 2026-12-07
+  uses: 5
   yield: 1
 - q: quantum information conference {year}
   last_used: 2026-12-03
@@ -49,8 +49,8 @@
   uses: 4
   yield: 0
 - q: quantum technology conference Europe {year}
-  last_used: 2026-11-27
-  uses: 3
+  last_used: 2026-12-07
+  uses: 4
   yield: 0
 - q: quantum industry conference {year}
   last_used: 2026-12-03
@@ -61,13 +61,13 @@
   uses: 6
   yield: 2
 - q: quantum computing conference North America {year}
-  last_used: 2026-11-30
-  uses: 4
+  last_used: 2026-12-07
+  uses: 5
   yield: 0
 - q: quantum education outreach conference {year}
-  last_used: 2026-11-30
-  uses: 4
-  yield: 1
+  last_used: 2026-12-07
+  uses: 5
+  yield: 2
 - q: student quantum hackathon university {year}
   last_used: 2026-11-30
   uses: 3

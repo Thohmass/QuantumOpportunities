@@ -1,0 +1,27 @@
+id: q-day-finance-space-luxembourg-2027
+name: Q-Day Finance & Space 2027 (Luxembourg)
+type: conference
+status: confirmed
+format: in_person
+dates:
+  start: 2027-02-04
+  end: 2027-02-04
+location:
+  city: Luxembourg
+  country: LU
+organizers: [luxembourg-quantum-alliance]
+topics: [pqc, business]
+audience: [industry]
+eligibility: One-day executive summit; participation is free but attendance is subject to a selection process
+url: https://www.qdaysummit.com/en/series/luxembourg
+description: One-day executive summit in Luxembourg on quantum threats and post-quantum readiness for the finance and space sectors, organised by the Luxembourg Quantum Alliance with Q-Day Summit as partner. Venue not yet published.
+sources:
+  - url: https://www.qdaysummit.com/en/series/luxembourg
+    kind: official
+    accessed: 2026-12-07
+checks:
+  last_checked: 2026-12-07
+  unchanged_streak: 0
+added:
+  date: 2026-12-07
+  by: scout-2026-12-07
