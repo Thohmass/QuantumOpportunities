@@ -45,6 +45,7 @@ Accounts would make personal features easier and enable social ones:
 Discussed and wanted; not started. Each needs an issue approved by the owner first (new dependencies, a workflow and/or a schema change, per CLAUDE.md).
 
 ### 1. Watches and email notifications (the most important missing feature)
+- **Full proposal (14 Dec 2026):** `10-notifications.md`: interests as saved searches, alerts within ~15 minutes of a deploy, feeds → email → push.
 - **What:** people sign up with an email, set up their own watches and get a digest of changes.
   - Sign-in: magic link first, passkeys added on top. No passwords.
   - Watches: any filter or search (types, topics, organisations, cities, countries, continents…). A watch is the filter address the site already makes, so a "Watch this search" button can sit on any view.

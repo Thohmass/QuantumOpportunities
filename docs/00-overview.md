@@ -31,6 +31,7 @@ A fast static website that lists opportunities in quantum science and technology
 | 05-maintenance | Feedback channels, monitoring, routine, incident handling, licensing |
 | 06-roadmap | After the MVP |
 | 07-design-vision | Linked views, map as a lens, timeline selection, future visual identity |
+| 10-notifications | Proposal: alerts for events matching a person's interests (feeds, email, push) |
 
 ## 4. Glossary
 
