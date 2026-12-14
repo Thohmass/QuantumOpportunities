@@ -51,7 +51,7 @@ async function main() {
   const v = assessToken({ status, expiration, now: new Date() });
   summary(`**Data token:** ${v.message}`);
   if (!v.ok) {
-    console.log(`::${dry ? 'warning' : 'error'}::${v.message}`);
+    console.log(dry ? `::warning::${v.message} (Test run: carrying on.)` : `::error::${v.message}`);
     if (!dry) process.exit(1);
     return;
   }
