@@ -57,6 +57,17 @@ jobs:
           echo "open=$n" >> "$GITHUB_OUTPUT"
           [ "$n" = "0" ] || echo "::notice::An agent data PR is still open; skipping this run."
 
+      # DATA_PR_TOKEN opens the data PR at the end. Check it first, so a missing or expired token fails in seconds
+      # with renewal steps instead of after the agents' whole run (Dec 2026: three Scout runs and a Refresher run
+      # lost), and open a reminder issue two weeks before it expires. Test runs only warn.
+      - name: Check DATA_PR_TOKEN
+        if: steps.open.outputs.open == '0'
+        env:
+          DATA_PR_TOKEN: ${{ secrets.DATA_PR_TOKEN }}
+          REPO: ${{ github.repository }}
+          DRY: ${{ steps.open.outputs.dry }}
+        run: npx tsx scripts/check-data-token.ts
+
       - name: Index, sources, queries and suggestions (no AI)
         if: steps.open.outputs.open == '0'
         env:
