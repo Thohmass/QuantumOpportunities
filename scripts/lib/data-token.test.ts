@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { assessToken, parseExpiration, reminderTitle, WARN_DAYS } from './data-token.ts';
+import { assessToken, parseExpiration, WARN_DAYS } from './data-token.ts';
 
 const now = new Date('2026-12-14T22:00:00Z');
 
@@ -48,11 +48,5 @@ describe('parseExpiration', () => {
     expect(parseExpiration('2027-12-14T10:00:00Z')?.toISOString()).toBe('2027-12-14T10:00:00.000Z');
     expect(parseExpiration('soon')).toBeUndefined();
     expect(parseExpiration(undefined)).toBeUndefined();
-  });
-});
-
-describe('reminderTitle', () => {
-  it('names the expiry day, so there is one reminder per token', () => {
-    expect(reminderTitle('2027-12-14')).toBe('Renew DATA_PR_TOKEN: it expires on 2027-12-14');
   });
 });

@@ -69,8 +69,3 @@ export function assessToken({ status, expiration, now }: TokenCheck): TokenVerdi
       : `DATA_PR_TOKEN works; it expires on ${expiresOn} (in ${daysLeft} days).`,
   };
 }
-
-/** Title of the reminder issue; one open issue per expiry date. */
-export function reminderTitle(expiresOn: string): string {
-  return `Renew DATA_PR_TOKEN: it expires on ${expiresOn}`;
-}
