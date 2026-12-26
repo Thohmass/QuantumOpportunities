@@ -221,3 +221,23 @@ describe('Schedules', () => {
     expect(on('deploy').push).toEqual({ branches: ['main'] });
   });
 });
+
+// DATA_PR_TOKEN is checked before the agents run, in both agent workflows (Dec 2026).
+describe('Data token pre-flight', () => {
+  for (const [file, job] of [
+    ['scout', 'scout'],
+    ['refresher', 'refresh'],
+  ] as const) {
+    it(`${file}: checks the token before any agent step, with the secret only in env`, () => {
+      const all: (Step & { run?: string })[] = parse(
+        readFileSync(`.github/workflows/${file}.yml`, 'utf8'),
+      ).jobs[job].steps;
+      const check = all.findIndex((s) => s.name === 'Check DATA_PR_TOKEN');
+      const firstAgent = all.findIndex((s) => s.uses?.startsWith('anthropics/claude-code-action'));
+      expect(check).toBeGreaterThan(-1);
+      expect(check).toBeLessThan(firstAgent);
+      expect(all[check]!.env?.DATA_PR_TOKEN).toBe('${{ secrets.DATA_PR_TOKEN }}');
+      expect(all[check]!.run).toBe('npx tsx scripts/check-data-token.ts');
+    });
+  }
+});
