@@ -1,0 +1,35 @@
+id: quantumspeedup-2027
+name: QuantumSpeedUp 2027 Workshop
+type: workshop
+status: confirmed
+format: in_person
+dates:
+  start: "2027-01-27"
+  end: "2027-01-28"
+deadlines:
+  - { kind: registration, date: "2027-01-12" }
+location:
+  city: Gdańsk
+  country: PL
+  venue: University of Gdańsk, Faculty of Mathematics, Physics and Informatics
+organizers: [ictqt-gdansk]
+topics: [computing]
+audience: [researcher]
+url: https://ictqt.ug.edu.pl/quantumspeedup-2027-workshop/
+description: Two-day meeting of four Polish quantum technology centres with three-minute speed talks, poster sessions, presentation of IRAP FENG project results and a gathering of centre directors and group leaders.
+cost:
+  kind: paid
+  note: PLN 500 covers organisational costs and coffee breaks.
+sources:
+  - url: https://ictqt.ug.edu.pl/quantumspeedup-2027-workshop/
+    kind: official
+    accessed: 2026-12-28
+  - url: https://www.qureca.com/calendar/quantumspeedup-2027-workshop/
+    kind: aggregator
+    accessed: 2026-12-28
+checks:
+  last_checked: 2026-12-28
+  unchanged_streak: 0
+added:
+  date: 2026-12-28
+  by: scout-2026-12-28

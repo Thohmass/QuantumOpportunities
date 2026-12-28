@@ -1,0 +1,37 @@
+id: quantum-connections-winter-school-2027
+name: 3rd Quantum Connections Winter School 2027
+type: winter_school
+status: confirmed
+format: in_person
+dates:
+  start: "2027-01-03"
+  end: "2027-01-16"
+location:
+  city: Stockholm
+  country: SE
+topics: [computing, communication, qit]
+audience: [msc, phd, postdoc]
+url: https://quantum-connections.net
+description: Two-week winter school for students and young researchers on quantum mechanics, quantum algorithms, quantum communication and recent experimental advances, taught by leading researchers including Nobel laureates.
+cost:
+  kind: paid
+  note: Postdocs and students CNY 3,500; faculty CNY 6,000.
+sources:
+  - url: https://indico.fysik.su.se/event/9891/
+    kind: official
+    accessed: 2026-12-28
+    note: Dates and programme; no venue given on the page
+  - url: https://quantum-connections.net
+    kind: official
+    accessed: 2026-12-28
+    note: Registration open, fees; start date only
+  - url: https://www.qureca.com/calendar/3rd-quantum-connections-winter-school-2027/
+    kind: aggregator
+    accessed: 2026-12-28
+    note: Source of the Stockholm location; the official pages do not state a venue
+checks:
+  last_checked: 2026-12-28
+  unchanged_streak: 0
+added:
+  date: 2026-12-28
+  by: scout-2026-12-28
