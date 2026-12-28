@@ -5,20 +5,20 @@
   url: https://quantum.info/conf/2027.html
   kind: aggregator
   covers: [conferences, workshops, schools]
-  note: One page per year (/conf/<year>.html). Dates there are hints; confirm on official pages.
-  last_scanned: 2026-12-07
-  scans: 7
+  note: One page per year (/conf/<year>.html). Dates there are hints; confirm on official pages. On 2026-12-28 WebFetch failed with a certificate error and the browser got a 404 for /conf/2027.html, so the page was not read.
+  last_scanned: 2026-12-28
+  scans: 8
   yield: 26
-  zero_yield_streak: 1
+  zero_yield_streak: 2
 - id: nordita-nordic-quantum-events
   name: Nordita – Nordic quantum events
   url: https://nordita.org/nordic-quantum/nordic-quantum-events
   kind: aggregator
   covers: [Nordic conferences, workshops, schools]
-  last_scanned: 2026-12-07
-  scans: 8
+  last_scanned: 2026-12-28
+  scans: 9
   yield: 4
-  zero_yield_streak: 2
+  zero_yield_streak: 3
   note: Listings failed to load on 2026-11-08 to 2026-11-30 but worked in the browser on 2026-12-03 (4 s wait; shows 8 of 16 events, the "Load More" button can't be used); the page links the Nordic Quantum Career Fair 2027 (created from its own page).
 - id: qureca-calendar
   name: QURECA quantum events calendar
@@ -29,19 +29,19 @@
     format: ical
     url: https://www.qureca.com/events/list/?ical=1
     all_quantum: true
-  last_scanned: 2026-12-07
-  scans: 13
-  yield: 10
-  zero_yield_streak: 1
+  last_scanned: 2026-12-28
+  scans: 14
+  yield: 13
+  zero_yield_streak: 0
 - id: qt-eu-events
   name: Quantum Flagship (qt.eu) events
   url: https://qt.eu/events
   kind: aggregator
   covers: [European conferences, schools]
-  last_scanned: 2026-12-07
-  scans: 8
-  yield: 4
-  zero_yield_streak: 1
+  last_scanned: 2026-12-28
+  scans: 9
+  yield: 5
+  zero_yield_streak: 0
 - id: nanowerk-quantum-events
   name: Nanowerk event calendar (quantum)
   url: https://www.nanowerk.com/events.php
@@ -66,10 +66,10 @@
   url: https://www.houches-school-physics.com/
   kind: organiser
   covers: [schools]
-  last_scanned: 2026-12-07
-  scans: 10
+  last_scanned: 2026-12-28
+  scans: 11
   yield: 11
-  zero_yield_streak: 5
+  zero_yield_streak: 6
   note: The programme page works at /program/program-2027/ (with trailing slash; without it 404).
 - id: ihp-paris
   name: Institut Henri Poincaré – programmes
@@ -174,11 +174,11 @@
   feed:
     format: rss
     url: https://www.google.com/alerts/feeds/06639093261592533807/15137199719413512377
-  last_scanned: 2026-12-07
-  scans: 4
+  last_scanned: 2026-12-28
+  scans: 5
   yield: 0
-  zero_yield_streak: 4
-  note: Google Alert of the project account (agentomass), delivered as RSS. Items are hints, not sources.
+  zero_yield_streak: 5
+  note: Google Alert of the project account (agentomass), delivered as RSS. Items are hints, not sources. 2026-12-28 items were Vietnamese news on a student AI/quantum finance contest; vietnam.vn returned 403, no organiser page found.
 - id: google-alert-qiskit-fall-fest
   name: "Google Alert: 'Qiskit Fall Fest'"
   url: https://www.google.com/alerts/feeds/06639093261592533807/4869174282658340114
@@ -205,10 +205,10 @@
   feed:
     format: rss
     url: https://realmscape.substack.com/feed
-  last_scanned: 2026-12-07
-  scans: 6
+  last_scanned: 2026-12-28
+  scans: 7
   yield: 0
-  zero_yield_streak: 6
+  zero_yield_streak: 7
   note: Weekly Substack roundup with a student-opportunities section. Items are hints, not sources. Feed returned HTTP 403 to the prep step and WebFetch on 2026-11-15, 2026-11-18, 2026-11-25 and 2026-11-27; the browser got a Cloudflare check on 2026-11-18 and 2026-11-25 (not bypassed).
 - id: nordic-qai-community-meetup
   name: Nordic Quantum AI Community (Meetup)
@@ -241,10 +241,10 @@
   feed:
     format: rss
     url: https://bsky.app/profile/unitary.foundation/rss
-  last_scanned: 2026-12-07
-  scans: 10
+  last_scanned: 2026-12-28
+  scans: 11
   yield: 0
-  zero_yield_streak: 10
+  zero_yield_streak: 11
   note: Public profile RSS, no login. Posts are hints, not sources.
 - id: quantiki-bluesky
   name: Quantiki on Bluesky

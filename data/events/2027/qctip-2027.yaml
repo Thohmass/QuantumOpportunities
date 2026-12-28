@@ -1,0 +1,33 @@
+id: qctip-2027
+name: QCTiP 2027 – Quantum Computing Theory in Practice
+type: conference
+status: confirmed
+format: in_person
+dates:
+  start: "2027-04-12"
+  end: "2027-04-14"
+deadlines:
+  - { kind: abstract, date: "2027-01-12", note: Talk submission closes; talk registration by 2027-01-08. }
+  - { kind: abstract, date: "2027-01-26", note: Poster submission closes. }
+location:
+  city: Leiden
+  country: NL
+  venue: Stadsgehoorzaal Leiden
+organizers: [leiden-university]
+topics: [computing, qc-algorithms]
+audience: [researcher, industry]
+url: https://2027.qctip.com/
+description: Conference on applied aspects of quantum computing theory, bringing academics and industry together. Expects around 400 participants, with keynotes, industry talks, contributed talks and posters.
+sources:
+  - url: https://2027.qctip.com/
+    kind: official
+    accessed: 2026-12-28
+  - url: https://qt.eu/events/qctip-2027
+    kind: aggregator
+    accessed: 2026-12-28
+checks:
+  last_checked: 2026-12-28
+  unchanged_streak: 0
+added:
+  date: 2026-12-28
+  by: scout-2026-12-28

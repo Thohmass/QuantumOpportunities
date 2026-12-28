@@ -4,14 +4,20 @@
   found: 2026-11-25
   hint: Dates seen only on aggregator showsbee.com; official Alpha Events page alphaevents.com/events-quantumtechus returns 403 to WebFetch and the browser (again 2026-11-30, 2026-12-04, 2026-12-07 WebFetch); 2026 edition was 25–26 Jun 2026
   url: https://www.alphaevents.com/events-quantumtechus
-  tries: 4
-  last_tried: 2026-12-07
+  tries: 5
+  last_tried: 2026-12-28
 - title: ITAMP Winter School on AMO Science – Strong Quantum Light-Matter Interactions (14–20 Feb 2027, Oracle, Arizona)
   found: 2026-12-04
   hint: Seen on quantum.info/conf/2027.html; the linked ITAMP page lweb.cfa.harvard.edu/itamp-event/winter-school-strong-quantum-light-matter-interactions returned 404 again on 2026-12-07
   url: https://lweb.cfa.harvard.edu/itamp-event/winter-school-strong-quantum-light-matter-interactions
-  tries: 2
-  last_tried: 2026-12-07
+  tries: 3
+  last_tried: 2026-12-28
+- title: WACQT May Meeting 2027 and WACQT Industry Workshop (10–13 May and 26 May 2027, Gothenburg)
+  found: 2026-12-28
+  hint: Listed on the Nordita Nordic Quantum events page without a link; may be internal meetings. No official page found
+  url: https://nordita.org/nordic-quantum/nordic-quantum-events
+  tries: 1
+  last_tried: 2026-12-28
 - title: QuanTim 2027, Brisbane (7–9 Jul 2027)
   found: 2026-12-07
   hint: Seen on quantum.info/conf/2027.html without a link; a web search found it only on the aggregator quantum.technology/conf/2027.html. No organiser or official page found
@@ -24,3 +30,21 @@
   url: https://iqtevent.com
   tries: 2
   last_tried: 2026-12-07
+- title: Quantum Ideas Factory 2027 (7–10 Jan 2027, Abbe Center of Photonics, Jena)
+  found: 2026-12-28
+  hint: Seen on the QURECA calendar, which links asp.uni-jena.de/19910/2027-03-07-quantum-ideas-factory-2027 (URL date 2027-03-07 does not match the January dates); that page failed in WebFetch and the browser (connection refused)
+  url: https://www.asp.uni-jena.de/19910/2027-03-07-quantum-ideas-factory-2027
+  tries: 1
+  last_tried: 2026-12-28
+- title: AOF AI-Quantum Challenge 2027 (Academy of Finance, Hanoi; student contest, dates unknown)
+  found: 2026-12-28
+  hint: News (vietnam.vn, opened in the browser) says the 2026 final was on 27 Dec 2026 and the organisers launched the 2027 edition; no dates and no organiser page found yet
+  url: https://www.vietnam.vn/en/lan-dau-tien-sinh-vien-thi-ung-dung-ai-va-cong-nghe-luong-tu-trong-linh-vuc-tai-chinh
+  tries: 1
+  last_tried: 2026-12-28
+- title: Quantum Means Business at CES 2027 (7 Jan 2027, Las Vegas Convention Center)
+  found: 2026-12-28
+  hint: QURECA lists a half-day add-on track by Quantum World Congress; ces.tech/conference confirms the track exists at LVCC but gives no date, which sits on ces.tech/schedule
+  url: https://www.ces.tech/conference/
+  tries: 1
+  last_tried: 2026-12-28

@@ -1,0 +1,33 @@
+id: mlqp-obergurgl-2027
+name: Machine Learning & Quantum Physics Workshop Obergurgl 2027
+type: workshop
+status: confirmed
+format: in_person
+dates:
+  start: "2027-03-21"
+  end: "2027-03-27"
+location:
+  city: Innsbruck
+  country: AT
+  venue: Universitätszentrum Obergurgl (University of Innsbruck)
+topics: [qml, qit]
+audience: [researcher]
+url: https://mlqp-obergurgl.conf.tuwien.ac.at/
+description: Fifth yearly workshop where quantum physicists and computer scientists meet on machine learning for quantum systems and quantum methods for learning, such as neural quantum states and quantum kernels. Programme runs 22–26 March.
+cost:
+  kind: paid
+  note: Fee of 250 EUR.
+sources:
+  - url: https://mlqp-obergurgl.conf.tuwien.ac.at/
+    kind: official
+    accessed: 2026-12-28
+    note: Official page gives 21–27 March 2027; the QURECA listing shows January dates, which look wrong
+  - url: https://www.qureca.com/calendar/machine-learning-quantum-physics-workshop-obergurgl/
+    kind: aggregator
+    accessed: 2026-12-28
+checks:
+  last_checked: 2026-12-28
+  unchanged_streak: 0
+added:
+  date: 2026-12-28
+  by: scout-2026-12-28
